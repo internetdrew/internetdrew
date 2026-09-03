@@ -3,7 +3,7 @@
 Full-stack engineer. Strong bias toward interface craft, interaction design, and the details that make software feel intentional.
 
 ## Things I've Built
-- [MenuNook](https://github.com/internetdrew/menu-nook-app) - An online menu maker that allows you to create, share, and keep your menu current without signing up for a website builder, POS system, or e-commerce platform you don't need.
+- [MenuNook](https://github.com/internetdrew/menu-nook-app) - A focused online menu maker for businesses that want something simpler than a website, POS, or ecommerce platform.
 - [Absence AI](https://github.com/internetdrew/absence-ai) - A voice-powered absence reporting demo that turns natural parent conversations into structured school actions, exploring how AI can remove repetitive admin work without adding friction.
 
 ## Things I've Written
