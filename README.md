@@ -1,6 +1,6 @@
 ## Hi, I'm Andrew!
 
-I design and build software with little touches that people love feeling, even when they can't quite put their finger on them.
+I design and build software with little details people love, even when they can't quite put their finger on them.
 
 Big fan of small teams, fuzzy problems, and figuring out what people actually care about.
 
